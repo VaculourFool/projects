@@ -1,0 +1,29 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), payment=()
+/farm/demo/*
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-ancestors 'self'
+/farm/demo/map/*
+  Cache-Control: public, max-age=86400
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/farm/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/farm/privacy
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/farm/credits
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/farm/demo/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/ricordi/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/nwyou/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/rand-radar/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/skandeer/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/hilux/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
