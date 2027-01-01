@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hilux · Giancarlo</title>
+<link rel="canonical" href="https://giancarlo.co.za/hilux/">
+<meta name="description" content="A 3D scan of a 2001 Hilux. Drag to turn it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://giancarlo.co.za/hilux/">
+<meta property="og:title" content="Hilux">
+<meta property="og:image" content="https://giancarlo.co.za/hilux/poster.jpg">
+<meta name="theme-color" content="#f4f2ed">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315191d'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='17' text-anchor='middle' fill='%23f4f2ed'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+:root{--paper:#f4f2ed;--ink:#15191d;--line:#d6d1c5}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif}
+#view,#view canvas,#poster{position:fixed;inset:0;width:100%;height:100%;display:block}
+#view{touch-action:none;cursor:grab;outline-offset:-4px}
+#view:active{cursor:grabbing}
+#poster{object-fit:contain;pointer-events:none;transition:opacity .4s}
+.back{position:fixed;z-index:2;top:max(12px,env(safe-area-inset-top));left:12px;padding:10px 12px;color:inherit;text-underline-offset:.16em}
+.load{position:fixed;left:50%;bottom:max(40px,env(safe-area-inset-bottom));width:180px;height:4px;margin-left:-90px;border-radius:4px;background:var(--line);overflow:hidden}
+#bar{height:100%;background:var(--ink);transform:scaleX(0);transform-origin:left}
+#note{position:fixed;left:20px;right:20px;bottom:64px;margin:0;text-align:center}
+.ready #poster,.ready .load{opacity:0}
+@media (prefers-reduced-motion:reduce){#poster{transition:none}}
+</style>
+</head>
+<body>
+<a class="back" href="../">All projects</a>
+<div id="view" tabindex="0" role="application" aria-label="3D scan of a 2001 Hilux. Drag, or use the arrow keys, to turn it."></div>
+<img id="poster" src="poster.jpg" alt="">
+<div class="load" aria-hidden="true"><div id="bar"></div></div>
+<p id="note" role="status" hidden></p>
+<noscript><style>.load{display:none}</style></noscript>
+<script src="view.js" defer></script>
+</body>
+</html>

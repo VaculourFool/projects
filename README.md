@@ -6,6 +6,7 @@ Everything on [giancarlo.co.za](https://giancarlo.co.za): the projects list and 
 |---|---|---|
 | `/` | `index.html` | edited here |
 | `/nwyou/`, `/rand-radar/`, `/skandeer/` | the folder of the same name, styled by `project.css` | edited here |
+| `/hilux/` | `hilux/`, a 3D scan. The viewer is built from `tools/hilux-view.js` with three.js 0.160 and esbuild. | edited here |
 | `/farm/` | `farm/` | built in the Farm project, then copied here |
 | `/ricordi/` | `ricordi/` | made in the Ricordi project, then copied here |
 
