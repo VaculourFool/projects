@@ -5,7 +5,7 @@ Everything on [giancarlo.co.za](https://giancarlo.co.za): the projects list and 
 | Address | Folder | Where it comes from |
 |---|---|---|
 | `/` | `index.html` | edited here |
-| `/nwyou/`, `/rand-radar/`, `/skandeer/`, `/hilux/` | the folder of the same name, styled by `project.css` | edited here |
+| `/nwyou/`, `/rand-radar/`, `/skandeer/` | the folder of the same name, styled by `project.css` | edited here |
 | `/farm/` | `farm/` | built in the Farm project, then copied here |
 | `/ricordi/` | `ricordi/` | made in the Ricordi project, then copied here |
 
