@@ -24,3 +24,6 @@
 /still-wide.jpg /farm/still-wide.jpg 301
 /style.css /farm/style.css 301
 /three-license.txt /farm/three-license.txt 301
+/hilux /skandeer/hilux/ 301
+/hilux/ /skandeer/hilux/ 301
+/hilux/* /skandeer/hilux/:splat 301

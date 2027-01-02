@@ -13,6 +13,12 @@
 <meta name="theme-color" content="#f4f2ed">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315191d'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='17' text-anchor='middle' fill='%23f4f2ed'%3EG%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../project.css">
+<style>
+.shot{position:relative;display:block;margin:4px 0 16px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f4f2ed;text-decoration:none}
+.shot img{display:block;width:100%;height:auto}
+.shot span{position:absolute;left:16px;bottom:16px;font-weight:600;color:var(--paper);background:var(--ink);padding:10px 18px;border-radius:10px}
+.shot:hover span{background:var(--accent)}
+</style>
 </head>
 <body>
 <main>
@@ -22,6 +28,9 @@
 <p class="lead">Hand-held 3D scanning of whole vehicles, with a Creality CR-Scan Ferret Pro on Windows and an Android phone as a companion.</p>
 <a class="go" href="https://github.com/VaculourFool/skandeer">View the code</a>
 <span class="beside">github.com/VaculourFool/skandeer</span>
+<h2 id="example-scan">Example scan: a Hilux bakkie</h2>
+<a class="shot" href="hilux/"><img src="hilux/poster.jpg" alt="3D scan of a blue 2001 Hilux bakkie with a nudge bar and a rail cage on the bin" width="1200" height="800" loading="lazy"><span>Turn it in 3D</span></a>
+<p>This is the bakkie Skandeer is being built to scan. This early version was made with Creality’s own scanning app, before Skandeer could scan on its own. The scans were joined by hand, the right side is a mirror of the left, and parts that weren’t scanned, like the roof, were filled in. It will be replaced with a scan made in Skandeer.</p>
 <h2>How it works</h2>
 <dl>
 <div><dt>Scan</dt><dd>The Windows app reads the scanner straight over USB, without Creality’s software. A distance bar, beeps and a coloured border tell you when to move closer, move back or slow down.</dd></div>
@@ -41,7 +50,6 @@
 <p class="small">Checked on a Ferret Pro on 1 January 2027.</p>
 <h2>How far along it is</h2>
 <p>It’s an early version, so expect rough edges and changes to the recording format. Scanning dark surfaces still needs a proper test, and the code’s notes say the phone app has not been run on a phone yet.</p>
-<p>It was made to scan the <a href="../hilux/">Hilux</a>.</p>
 <footer>Free software under the GNU GPL, version 3 or later. An independent project, not made or endorsed by Creality or Orbbec.</footer>
 </main>
 </body>
