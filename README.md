@@ -6,11 +6,15 @@ Everything on [giancarlo.co.za](https://giancarlo.co.za): the projects list and 
 |---|---|---|
 | `/` | `index.html` | edited here |
 | `/nwyou/`, `/rand-radar/`, `/skandeer/` | the folder of the same name, styled by `project.css` | edited here |
-| `/hilux/` | `hilux/`, a 3D scan. The viewer is built from `tools/hilux-view.js` with three.js 0.160 and esbuild. | edited here |
+| `/skandeer/hilux/` | `skandeer/hilux/`, the Hilux example scan for Skandeer. The viewer is built from `tools/hilux-view.js` with three.js 0.160 and esbuild. The old `/hilux/` address redirects here. | edited here |
 | `/farm/` | `farm/` | built in the Farm project, then copied here |
 | `/ricordi/` | `ricordi/` | made in the Ricordi project, then copied here |
 
 `_headers` and `_redirects` are the site's Cloudflare settings. The redirects keep old Farm links working.
+
+## Swapping the Hilux scan
+
+The scan is `skandeer/hilux/hilux.glb` (a GLB with meshopt compression and a WebP texture) plus `skandeer/hilux/poster.jpg`, the still that shows while it loads and on the Skandeer page. To use a new scan, replace those two files under the same names; the pages don't need to change. Before uploading, look over the texture and blank out any number plate, VIN or personal detail. Then update the text under "Example scan" in `skandeer/index.html` if the new scan was made differently.
 
 ## Changing the site
 

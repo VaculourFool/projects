@@ -25,5 +25,5 @@
   Cache-Control: public, max-age=0, must-revalidate, no-transform
 /skandeer/
   Cache-Control: public, max-age=0, must-revalidate, no-transform
-/hilux/
+/skandeer/hilux/
   Cache-Control: public, max-age=0, must-revalidate, no-transform

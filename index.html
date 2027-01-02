@@ -32,7 +32,12 @@ a.go:hover,a.go:focus-visible{background:var(--accent);color:#fff;outline:none}
 span.go{grid-column:2;grid-row:1/span 2;justify-self:end;color:var(--mute);font-size:.9rem;white-space:nowrap}
 .url{font-size:.85rem;color:var(--mute);grid-column:1;word-break:break-all}
 footer{margin-top:44px;color:var(--mute);font-size:.85rem}
-@media (max-width:560px){li{grid-template-columns:1fr}a.go,span.go{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}}
+a.sub{grid-column:1/-1;margin-top:10px;display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;padding:12px 14px 12px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;text-decoration:none;color:inherit}
+a.sub:hover,a.sub:focus-visible{background:var(--paper);outline:none}
+.subname{font-weight:600}
+.subwhat{grid-column:1;color:var(--mute);font-size:.92rem}
+.subgo{grid-column:2;grid-row:1/span 2;font-weight:600;font-size:.92rem;color:var(--accent);white-space:nowrap}
+@media (max-width:560px){li{grid-template-columns:1fr}a.go,span.go{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}a.sub{grid-template-columns:1fr}.subgo{grid-column:1;grid-row:auto}}
 </style>
 </head>
 <body>
@@ -63,18 +68,13 @@ footer{margin-top:44px;color:var(--mute);font-size:.85rem}
 <p class="what">3D scanning software for the Creality Ferret Pro, with an Android phone companion. GPL v3. Still being tested. Not made by Creality.</p>
 <span class="url">giancarlo.co.za/skandeer</span>
 <a class="go" href="https://giancarlo.co.za/skandeer/">Open</a>
+<a class="sub" href="https://giancarlo.co.za/skandeer/hilux/"><span class="subname">Hilux bakkie scan</span><span class="subwhat">An example 3D scan of a 2001 Hilux that you can turn and zoom.</span><span class="subgo">View</span></a>
 </li>
 <li>
 <h2>Ricordi <span class="tag live">Live</span> <span class="tag">Early version</span></h2>
 <p class="what">Turns a tablet or phone into a story recorder for an older relative, with their stories, a timeline, people and places. Recordings stay on your own device.</p>
 <span class="url">giancarlo.co.za/ricordi</span>
 <a class="go" href="https://giancarlo.co.za/ricordi/">Open</a>
-</li>
-<li>
-<h2>Hilux build <span class="tag">In progress</span></h2>
-<p class="what">A 2001 Hilux 2.7 Raider, redesigned: regen braking, hydropneumatic suspension, an aero bin cover and canopy, tyre inflation, a thermal night camera and the electronics that tie it together.</p>
-<span class="url">giancarlo.co.za/hilux</span>
-<a class="go" href="https://giancarlo.co.za/hilux/">Open</a>
 </li>
 </ul>
 <footer>Updated January 2027.</footer>
