@@ -10,6 +10,8 @@ Everything on [giancarlo.co.za](https://giancarlo.co.za): the projects list and 
 | `/farm/` | `farm/` | built in the Farm project, then copied here |
 | `/ricordi/` | `ricordi/` | made in the Ricordi project, then copied here |
 
+The fire and weather map on the projects list is a site of its own, `map.giancarlo.co.za` (Cloudflare Worker `fire-map`). Only the link to it is here.
+
 `_headers` and `_redirects` are the site's Cloudflare settings. The redirects keep old Farm links working.
 
 ## Swapping the Hilux scan
