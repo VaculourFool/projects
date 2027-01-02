@@ -1,0 +1,42 @@
+@font-face{font-family:Barlow;font-weight:400;src:url(barlow-400.woff2)format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(barlow-600.woff2)format("woff2");font-display:swap}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;src:url(barlow-semi-condensed-700.woff2)format("woff2");font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f4f1e8,#10150f);--card:light-dark(#fff,#1b221b);--ink:light-dark(#17201a,#f2f3ec);--soft:light-dark(#4d5850,#b0baae);--main:light-dark(#24572f,#96d39c);--on:light-dark(#fff,#0a1f0e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.name{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:700;line-height:1.06;margin:0;text-wrap:balance}
+a{color:var(--main);text-underline-offset:3px}a:focus-visible{outline:3px solid #ffc53d;outline-offset:3px;border-radius:6px}
+.in{max-width:74rem;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+header{position:fixed;inset:0 0 auto;z-index:3;color:#fff}header .in{display:flex;justify-content:space-between;align-items:center;min-height:72px}
+.name{font-size:28px;color:#fff;text-decoration:none;text-shadow:0 1px 10px #0f2a1a99}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:12px 36px;border-radius:16px;background:var(--main);color:var(--on);font-weight:600;font-size:19px;text-decoration:none}
+header .go{min-height:44px;padding:8px 20px;border-radius:14px;font-size:17px;background:#1c3d25;color:#fff}
+#sky{display:none}
+/* Without the flight (no script or no WebGL) each stop is a still picture. */
+.stop{position:relative;background:#7a9a5a center/cover}.stop:nth-child(1){background-image:url(still-0.jpg)}.stop:nth-child(2){background-image:url(still-1.jpg)}.stop:nth-child(3){background-image:url(still-2.jpg)}.stop:nth-child(4){background-image:url(still-3.jpg)}.stop:nth-child(5){background-image:url(still-4.jpg)}.stop:nth-child(6){background-image:url(still-5.jpg)}
+.wait .stop{background-image:none}.wait .first{background-image:url(still-0.jpg)}@media(min-width:700px){.first,.wait .first{background-image:url(still-wide.jpg)!important}.fly .first{background:none!important}}
+.pin{position:relative;height:100vh;height:100svh;max-width:74rem;margin:0 auto;padding:88px 20px 28px;display:flex;align-items:flex-end}
+.fly #sky{display:block;position:fixed;inset:0 0 auto;width:100%;height:100vh;height:100lvh}
+.fly .stop{background:none;height:160vh;height:160svh}.fly .last{height:115vh;height:115svh}.fly .pin{position:sticky;top:0}
+.hero{color:#fff;max-width:36rem;text-shadow:0 1px 3px #20180a80,0 2px 22px #20180acc}.hero h1{font-size:clamp(46px,8vw,84px);letter-spacing:-.015em}.hero p{font-size:20px;line-height:1.45;margin:16px 0 0;max-width:30rem}
+.first::after{content:"";position:absolute;inset:auto 0 0;height:75vh;background:linear-gradient(#20180a00,#2a140a8c);z-index:0;pointer-events:none}.first .pin{z-index:1}.fly .first .pin::before{content:"";pointer-events:none;position:fixed;z-index:-1;left:0;right:0;bottom:0;height:75vh;background:linear-gradient(#20180a00,#2a140a96);opacity:var(--scrim,1)}.fly .first::after{display:none}
+.hint{display:none}.fly .hint,.wait .hint{display:flex;align-items:center;gap:8px;font-weight:600}.hint svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.card{position:relative;display:flex;align-items:center;gap:18px;width:100%;max-width:27rem;padding:22px;background:var(--card);border-radius:24px;box-shadow:0 14px 40px #1a140a40}.card h2{font-size:clamp(27px,3.4vw,36px)}
+.tile{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:20px;color:#fff}.tile svg{width:38px;height:38px;fill:currentColor}
+.blue{background:#1f6f9c}.clay{background:#8a4a30}.green{background:#24572f}.blaze{background:linear-gradient(160deg,#ffc53d,#ff8a1f 50%,#f4631a);color:#3a1500}
+.end{display:block;padding:28px 26px}.end h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:20px}.end .go{width:100%}.end p{margin:16px 0 0;color:var(--soft)}.end b{color:var(--ink)}
+footer{position:relative;z-index:2;background:#1c3d25;color:#e6eee4}footer .in{padding-top:36px;padding-bottom:44px}footer p{margin:0 0 14px;max-width:46rem;font-size:17px}footer a{color:#fff}footer .small{margin:0;font-size:15px;color:#b9cbb8}
+.paper header{position:static;background:#1c3d25}.paper header .go{background:#fff;color:#1c3d25}
+.text{max-width:46rem;padding-top:32px;padding-bottom:56px}.text h1{font-size:44px}.text h2{font-size:25px;margin:36px 0 8px}.text p{margin:12px 0}.text li{margin:7px 0}.text ul{padding-left:22px}
+@media(min-width:700px){.pin{align-items:center;padding-bottom:88px}.first .pin{align-items:flex-end;padding-bottom:56px}.card{padding:28px}}
+@media(prefers-reduced-motion:no-preference){.hint svg{animation:nod 1.8s ease-in-out infinite}@keyframes nod{50%{transform:translateY(5px)}}}
+
+/* The demo */
+.try{display:block;position:relative;margin:0 0 14px;border-radius:18px;overflow:hidden;color:#17201a;text-decoration:none;background:#eec66e}.try img{display:block;width:100%;height:clamp(110px,21vh,170px);object-fit:cover;object-position:0 100%}
+.try span{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:8px 16px;background:#ffc53d;font-weight:600;font-size:19px}.try svg{width:22px;height:22px;fill:currentColor}
+.end .small{font-size:15px;margin:0 0 16px;line-height:1.4}.end h2{margin-bottom:16px}
+#demo{width:min(1180px,96vw);height:min(840px,94vh);max-width:none;max-height:none;padding:0;border:0;border-radius:20px;overflow:hidden;background:#10150f;color:#fff}#demo::backdrop{background:#0c120dcc}#demo[open]{display:flex;flex-direction:column}
+#demo p{display:flex;justify-content:space-between;align-items:center;margin:0;padding:8px 10px 8px 20px;font-weight:600}#demo button{min-height:44px;padding:0 20px;border:0;border-radius:12px;background:#fff;color:#17201a;font:600 17px Barlow,system-ui,sans-serif;cursor:pointer}#demo button:focus-visible{outline:3px solid #ffc53d;outline-offset:2px}#demo div{flex:1;display:flex}#demo iframe{flex:1;border:0;width:100%;background:#f4f1e8}
+
+/* While the models load, a still picture stands where the flight will be */
+#still{display:none}.fly #still{display:block;position:fixed;inset:0 0 auto;height:100vh;height:100lvh;background:#c9b48a url(still-0.jpg) center/cover;transition:opacity .7s;pointer-events:none}@media(min-width:700px){.fly #still{background-image:url(still-wide.jpg)}}.ready #still{opacity:0}
